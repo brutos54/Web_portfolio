@@ -373,7 +373,15 @@
       body { background-attachment: scroll; }
       .nav-links { background: rgba(5, 10, 28, .97); }
     }
-
+.profile-photo {
+    width: 126px;
+    height: 126px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #70e3e0;
+    margin: 0 auto 20px;
+    display: block;
   </style>
 </head>
 <body>
@@ -408,7 +416,7 @@
           </div>
         </div>
         <aside class="profile-card reveal" aria-label="Profile summary">
-          <div class="profile-mark" aria-hidden="true">CC</div>
+          <img src="johnloyd.jpg" alt="Cris Chan" class="profile-photo">
           <strong>Cris Chan</strong>
           <p>Network Specialist</p>
           <p>IT Department</p>
